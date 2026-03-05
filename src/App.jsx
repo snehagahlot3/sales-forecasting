@@ -84,7 +84,7 @@ const short = n => n >= 1e5 ? `₹${(n/1e5).toFixed(1)}L` : `₹${Math.round(n/1
 //  GROQ API
 // ═══════════════════════════════════════════════════════════
 async function callGroq(prompt) {
-  const res = await fetch("http://localhost:3001/api/insights", {
+  const res = await fetch("https://sales-forecasting-2q4y.onrender.com/api/insights", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
